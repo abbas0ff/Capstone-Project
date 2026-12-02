@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large PTB-XL data
+cleaned_100/
+cleaned_500/
+ptbxl/
+*.zip
+*.npy
